@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+  *{
+        margin: 0px;
+        padding: 0px;
+    }
+    .ul{
+        list-style-type: none;
+        margin-left: 15%;
+      
+    }
+    li a
+    {
+        text-decoration: none;
+        font-size: large;
+        color: black;
+    }
+    .list{
+        display: inline-block;
+        font-size: 40px;
+        padding-right: 30px;
+        margin-top: 20px;
+    }
+   h1
+    {
+        font-size: 35px;
+        font-family: 'lucida sans';
+        margin-bottom: 15px;
+    }
+    nav{
+        background-color: peru;
+        position: sticky;
+        top: 0;
+        display: flex;
+    }
+ h1,.ul
+    {
+        display: inline-block;
+    }
+
+    .list-item{
+        display: inline-block;
+    }
+    .product{
+        text-decoration: none;
+        font-size: 30px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding-right: 60px;
+        color: black;
+    }
+    
+    .search-bar{
+        height:30px; 
+        width:350px; 
+        margin-top: 25px; 
+        margin-left: 170px;
+    }
+
+
+.menu-page {
+  width: 90%;
+  max-width: 900px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.menu-page h2 {
+  font-size: 2.2rem;
+  color: #d35400;
+  margin-bottom: 25px;
+}
+
+.menu-category {
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.menu-category h3 {
+  font-size: 1.5rem;
+  color: #c0392b;
+  margin-bottom: 10px;
+}
+
+.menu-category ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-category li {
+  display: flex;
+  justify-content: space-between;
+  background: #fff6f0;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #f1d0b0;
+  margin-bottom: 10px;
+}
+
+.menu-category li span:first-child {
+  font-weight: 600;
+  color: #5d4037;
+}
+
+.menu-category li span:last-child {
+  font-weight: 600;
+  color: #d35400;
+}
+
+
+
+    footer{
+        background-color: peru;
+        text-align: center;
+        height: 550px;
+        width: 100%;
+        /*margin-right: 500px;*/
+       /* font-size: 20px;*/}
+.footer-content{
+        display: inline-block;
+        list-style-type: none;
+        text-align: justify;
+        margin-right: 100px
+        
+        ;
+        margin-bottom: 20px;
+    }
+
+
+
+
+    </style>
+    <body>
+ 
+<nav>
+    <h1><img src="images/icons8-bakery-shop-96.png" style="height: 60px;width: 60px;">Bakery Shop</h1>
+    <div class="search-box">
+    <input type="text" value="Search Your Favorite Items" class="search-bar">
+    <span class="search-icon"><i class="html/search bar.png"></i></span> 
+    </div>
+    <ul class="ul">
+        <li class="list"><img src="images/home (1).png" alt="" width="25px" height="25px"><a href="">Home</a></li>
+        <li class="list"><img src="images/menu.png" alt="" width="25px" height="25px"><a href="">Menu</a></li>
+        <li class="list"><img src="images/icons8-offers-64.png" alt="" width="25px" height="25px"><a href="">Offers</a></li>
+        <!-- <li class="list"><img src="" alt="" width="25px" height="25px"><a href="">Online Ordering</a></li> -->
+        <li class="list"><img src="images/icons8-giftbox-66.png" alt="" width="25px" height="25px"><a href="">Gift Box</a></li>
+    </ul>
+    </nav> 
+ 
+
+
+
+
+<section class="menu-page">
+  <h2>Our Menu</h2>
+
+  <div class="menu-category">
+    <h3>Cakes</h3>
+    <ul>
+      <li><span> Birthday Cakes</span><span>$555.99 </span></li>
+      <li><span> Apple Cake</span><span>$650.90 </span></li>
+      <li><span>Carrot Cake </span><span>$415.99 </span></li>
+       <li><span>Chocolatee </span><span>$515.99 </span></li>
+      <li><span>Espresso Cakes </span><span> $555.99</span></li>
+      <li><span>Cheescake Cake </span><span>$680.90 </span></li>
+       <li><span>RedVelvet Cake </span><span> $515.99</span></li>
+      <li><span> cherry cake</span><span> $818.99</span></li>
+      
+    </ul>
+  </div>
+
+  <div class="menu-category">
+    <h3>Pizza</h3>
+    <ul>
+      <li><span>Beef Pizza </span><span>$555.99 </span></li>
+      <li><span> Chees Pizza</span><span> $610.90</span></li>
+      <li><span>Chicken Pizza </span><span>$315.99 </span></li>
+      <li><span>Chile Pizza </span><span>$215.99 </span></li>
+       <li><span>Detroit Pizza </span><span>$515.99 </span></li>
+      <li><span> Mushroom Pizza</span><span>$480.90 </span></li>
+      <li><span>Veg Pizza </span><span>$215.99 </span></li>
+       <li><span>Pan Pizza </span><span> $318.99</span></li>
+    </ul>
+  </div>
+
+  <div class="menu-category">
+    <h3>Juice</h3>
+    <ul>
+      <li><span> Orange Juice</span><span> $59.99</span></li>
+      <li><span> Mango Juice </span><span>$65.90 </span></li>
+      <li><span> Pineapple Juice</span><span>$49.99 </span></li>
+       <li><span>Watermelon Juice </span><span>$45.99 </span></li>
+      <li><span> Apple Juice</span><span>$55.99 </span></li>
+      <li><span> Pomogranate Juice</span><span>$80.90 </span></li>
+       <li><span>Grapes juice </span><span> $51.99</span></li>
+      <li><span>Banana Smoothie </span><span>$81.99 </span></li>
+
+    </ul>
+  </div>
+
+   <div class="menu-category">
+    <h3>Evening Snacks</h3>
+    <ul>
+      <li><span>Fruit Bowl  </span><span>$55.99 </span></li>
+      <li><span>Greek Yogurt With Honey Nuts </span><span>$120.90  </span></li>
+      <li><span> Roasted Chickpeas</span><span> $115.99</span></li>
+       <li><span>Veggie Sticks </span><span>$51.99 </span></li>
+      <li><span> Mixed Nuts&Seeds</span><span> $99.99</span></li>
+      <li><span> Cottage Chees with cucumber</span><span> $68.90</span></li>
+       <li><span>Oatmeal with fruits </span><span>$58.99 </span></li>
+      <li><span>Smoothie Juice </span><span> $81.99</span></li>
+     
+    </ul>
+  </div>
+   <div class="menu-category">
+    <h3>Cookies</h3>
+    <ul>
+      <li><span> Chocolate Chips</span><span>$50.99 </span></li>
+      <li><span>Oatmeal Raisin Cookie </span><span>$65.90 </span></li>
+      <li><span> Sugar Cookie</span><span> $41.99</span></li>
+       <li><span>Peanut Butter Cookie </span><span>$51.99 </span></li>
+      <li><span>Snickerdoodle Cookie </span><span>$55.99 </span></li>
+      <li><span>Double Chocolate </span><span>$68.90 </span></li>
+       <li><span>Chocolate Crinkle </span><span>$51.99 </span></li>
+      <li><span>Chocolate Espresso </span><span>$81.99 </span></li>
+      
+    </ul>
+  </div>
+   <div class="menu-category">
+    <h3>Chocolates</h3>
+    <ul>
+      <li><span>Kitkat Chocolate </span><span> $5.99</span></li>
+      <li><span>Dairymilk Chocolate </span><span>$10.90 </span></li>
+      <li><span>5star Chocolate </span><span> $10.99</span></li>
+       <li><span> Coconut chocolate</span><span>$51.99 </span></li>
+      <li><span> Mango Chocolate</span><span> $55.99</span></li>
+      <li><span> Banana Chocolate</span><span> $40.90</span></li>
+       <li><span>Strawberry Chocolate </span><span> $59.99</span></li>
+      <li><span> Apple Chocolate</span><span> $81.99</span></li>
+     
+    </ul>
+  </div>
+
+
+   <div class="menu-category">
+    <h3>Ice Cream</h3>
+    <ul>
+      <li><span>Vanilla Ice Cream </span><span> $55.99</span></li>
+      <li><span> Chocolate Ice Cream</span><span>$65.90 </span></li>
+      <li><span> Strawberry Ice Cream</span><span>$41.99 </span></li>
+       <li><span> Mango Ice Cream</span><span>$51.99 </span></li>
+      <li><span>Butterscotch Ice Cream </span><span>$50.99 </span></li>
+      <li><span> Coffee Ice Cream</span><span> $68.90</span></li>
+       <li><span> Cookies&Cream</span><span> $55.99</span></li>
+      <li><span>Belgian Chocolate Ice Cream </span><span> $81.99</span></li>
+     
+    </ul>
+  </div>
+
+   <!-- <div class="menu-category">
+    <h3>Chips</h3>
+    <ul>
+      <li><span> </span><span> </span></li>
+      <li><span>  </span><span> </span></li>
+      <li><span> </span><span> </span></li>
+       <li><span>  </span><span> </span></li>
+      <li><span>  </span><span> </span></li>
+      <li><span> </span><span> </span></li>
+       <li><span>  </span><span>  </span></li>
+      <li><span>  </span><span>  </span></li>
+     
+    </ul>
+  </div> -->
+
+   <div class="menu-category">
+    <h3>Bday Things</h3>
+    <ul>
+      <li><span>Birthday Cakes </span><span> $455.99</span></li>
+      <li><span> Baloons </span><span>$65.90 </span></li>
+      <li><span> Bday Stickers </span><span> $41.99</span></li>
+       <li><span>Bday Tuff </span><span> $51.99</span></li>
+      <li><span> Bday Cap </span><span>$49.99 </span></li>
+      <li><span> B’Day Sprey </span><span>$68.90 </span></li>
+       <li><span>Gift Card  </span><span>$215.99 </span></li>
+      <li><span>Bday Candle  </span><span>$18.99 </span></li>
+     
+    </ul>
+  </div>
+</section>
+
+<br>
+<br>
+<br>
+
+
+
+
+<div id="gfg"></div>
+<footer>
+    <div class="footer-content">  
+        <h1 style="font-size: 20px;">ENVANTO MARKET</h1>
+        <li>Terms</li> 
+        <li>Licenses</li>
+        <li >Become an affilicte</li>
+        <li>Cookies</li>
+        <li>Cookie Setting</li>
+    </div>
+    <div class="footer-content">       
+            <h1 style="font-size: 20px;">HELP</h1>
+            <li>Help Center</li> 
+            <li>Authors</li>
+    </div>
+    <div class="footer-content">
+        <h1 style="font-size: 20px;">OUR COMMUNITY</h1>
+        <li>Community</li> 
+        <li>Blog</li>
+        <li>Forums</li>
+        <li>Meetups</li>
+    </div>
+    <div class="footer-content">
+        <h1 style="font-size: 20px;">MEET ENVATO</h1>
+        <li>About Envato</li> 
+        <li>Careers</li>
+        <li>Privacy Policy</li>
+        <li>Do not sell or share my personal information</li>
+        <li>Sitemap</li>
+    </div>
+    <div>
+    <h1><img src="images/icons8-hiragana-e-50.png" style="margin-left: 1000px;" height="30px" width="30px">envato market</h1>
+    <h2 style="font-size: 20px; margin-left: 950px;">items sold</h2>
+    <h3 style="font-size: 20px; margin-left: 950px;">75,984,654</h3>
+    <h4 style="font-size: 20px; margin-left: 950px;">community earings</h4>
+    <h5 style="font-size: 20px; margin-left: 950px;">$1,180,190,638</h5>
+    </div>
+    <div>
+        <div><a href="https://www.youtube.com"><img src="images/youtube img.png" height="40px" width="40px"></a> <a href="https://twitter.com"><img src="images/twitter image.png" height="40px" width="40px"></a><a href="https://www.instagram.com"><img src="images/instagram.png" height="40px" width="40px"></a><a href="https://www.facebook.com"><img src="images/facebook img.png" height="40px" width="40px"></a></div>
+        <hr>
+        <div class="footer-content">   
+        <h1 style="font-size: 20px;">Envato.com</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Envato Element</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Placeit by Envato</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Envato Tuts+</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">All Products</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Sitemap</h1></div>
+        <div>
+        <h1 style="font-size: 30px; margin-left: 1110px;">Certified</h1>
+        <div><img src="images/circled b.png" style="font-size: 80px;margin-left: 1100px;height: 100px; width: 100px;padding-bottom: 20px;"></div>
+        </div>
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </body>
+    </html>

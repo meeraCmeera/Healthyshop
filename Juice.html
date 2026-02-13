@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+  *{
+        margin: 0px;
+        padding: 0px;
+    }
+    .ul{
+        list-style-type: none;
+        margin-left: 15%;
+      
+    }
+    li a
+    {
+        text-decoration: none;
+        font-size: large;
+        color: black;
+    }
+    .list{
+        display: inline-block;
+        font-size: 40px;
+        padding-right: 30px;
+        margin-top: 20px;
+    }
+   h1
+    {
+        font-size: 35px;
+        font-family: 'lucida sans';
+        margin-bottom: 15px;
+    }
+    nav{
+        background-color: peru;
+        position: sticky;
+        top: 0;
+        display: flex;
+    }
+ h1,.ul
+    {
+        display: inline-block;
+    }
+
+    .list-item{
+        display: inline-block;
+    }
+    .product{
+        text-decoration: none;
+        font-size: 30px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding-right: 60px;
+        color: black;
+    }
+    
+    .search-bar{
+        height:30px; 
+        width:350px; 
+        margin-top: 25px; 
+        margin-left: 170px;
+    }
+
+
+
+  content {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 300px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+  padding-right: 40px;
+  margin-left: 30px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin: 0 0 10px;
+  color: #333;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #c62828;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border: none;
+  background: #c62828;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a91f1f;
+}
+
+
+
+    footer{
+        background-color: peru;
+        text-align: center;
+        height: 550px;
+        width: 100%;
+        /*margin-right: 500px;*/
+       /* font-size: 20px;*/}
+.footer-content{
+        display: inline-block;
+        list-style-type: none;
+        text-align: justify;
+        margin-right: 100px
+        
+        ;
+        margin-bottom: 20px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+    <body>
+ 
+<nav>
+    <h1><img src="images/icons8-bakery-shop-96.png" style="height: 60px;width: 60px;">Bakery Shop</h1>
+    <div class="search-box">
+    <input type="text" value="Search Your Favorite Items" class="search-bar">
+    <span class="search-icon"><i class="html/search bar.png"></i></span>
+    </div>
+    <ul class="ul">
+        <li class="list"><img src="images/home (1).png" alt="" width="25px" height="25px"><a href="">Home</a></li>
+        <li class="list"><img src="images/menu.png" alt="" width="25px" height="25px"><a href="">Menu</a></li>
+        <li class="list"><img src="images/icons8-offers-64.png" alt="" width="25px" height="25px"><a href="">Offers</a></li>
+        <!-- <li class="list"><img src="" alt="" width="25px" height="25px"><a href="">Online Ordering</a></li> -->
+        <li class="list"><img src="images/icons8-giftbox-66.png" alt="" width="25px" height="25px"><a href="">Gift Box</a></li>
+    </ul>
+    </nav> 
+
+ <h2><img src="images/juice.jpg" style="height: 600px;width: 100%;"></h2>
+ 
+ 
+ <div class="content">
+
+ <div style="display: flex;padding-left: 10px;padding-top: 40PX;">
+  <div class="card">
+    <img src="images/Orange Juice.jpg" style="width: 350px; height: 300px;" alt="Chocolate Cake">
+    <div class="card-content">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Orange Juice</h3>
+      <p style="font-family: Georgia, 'Times New Roman', Times, serif;">
+      Orange juice is a fresh and healthy drink rich in vitamin C.
+      It has a sweet, tangy taste and is perfect for breakfast.
+      </p>
+      <span class="price">$59.99</span>
+      <a href="Ordernow.html"><button>Order Now</button></a>
+    </div>
+  </div>
+
+
+
+  
+  <div class="card">
+    <img src="images/Mango Juice.jpg"  style="width: 350px;height: 300px;"   alt="Chocolate Cake">
+    <div class="card-content">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Mango Juice</h3>
+      <p style="font-family: Georgia, 'Times New Roman', Times, serif;">
+    Mango juice is a sweet and refreshing drink made from ripe mangoes.
+    It is rich in vitamins and gives a natural boost of energy.
+      </p>
+      <span class="price">$65.90</span>
+     <a href="Ordernow.html"><button>Order Now</button></a> 
+    </div>
+  </div>
+  <div class="card">
+    <img src="images/Pineapple juice.jpg" style="width: 350px;height: 300px;"    alt="Chocolate Cake">
+    <div class="card-content">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Pineapple Juice</h3>
+      <p style="font-family: Georgia, 'Times New Roman', Times, serif;">
+    Pineapple juice is a tropical and refreshing drink with a sweet and tangy flavor.
+    It is rich in vitamin C and helps keep the body hydrated and energized.
+      </p>
+      <span class="price">$49.99</span>
+      <a href="Ordernow.html"> <button>Order Now</button>  </a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="images/Watermelon Juice.jpg"   style="width: 350px;height: 300px;"      alt="Chocolate Cake">
+    <div class="card-content">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Watermelon Juice</h3>
+      <p style="font-family: Georgia, 'Times New Roman', Times, serif;">
+       Watermelon juice is a cool and refreshing drink, perfect for hot days.
+       It is rich in water and nutrients that help keep the body hydrated.
+      </p>
+      <span class="price">$45.99</span>
+      <a href="Ordernow.html"> <button>Order Now</button>   </a>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+ <div style="display: flex;padding-left: 10px;padding-top: 40PX;">
+  <div class="card">
+    <img src="images/Apple Juice.jpg"  style="width: 350px;height: 300px;"  alt="Chocolate Cake">
+    <div class="card-content">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Apple Juice</h3>
+      <p style="font-family: Georgia, 'Times New Roman', Times, serif;">
+     Apple juice is a sweet and refreshing drink made from fresh apples.
+     It is rich in vitamins and provides natural energy for the body.
+      </p>
+      <span class="price">$55.99</span>
+      <a href="Ordernow.html"> <button>Order Now</button>   </a>
+    </div>
+  </div>
+
+
+
+  
+  <div class="card">
+    <img src="images/Pomegranate Juice.jpg"  style="width: 350px;height: 300px;"    alt="Chocolate Cake">
+    <div class="card-content">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Pomogranate Juice</h3>
+      <p style="font-family: Georgia, 'Times New Roman', Times, serif;">
+    Pomegranate juice is a rich and flavorful drink with a sweet and tangy taste.
+    It is full of antioxidants and helps support overall health.
+      </p>
+      <span class="price">$80.90</span>
+      <a href="Ordernow.html">  <button>Order Now</button>  </a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="images/Grapes Juice.jpg"   style="width: 350px;height: 300px;"    alt="Chocolate Cake">
+    <div class="card-content">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Grapes juice</h3>
+      <p style="font-family: Georgia, 'Times New Roman', Times, serif;">
+      Grape juice is a sweet and refreshing drink made from fresh grapes.
+      It is rich in antioxidants and gives a natural boost of energy.
+      </p>
+      <span class="price">$51.99</span>
+      <a href="Ordernow.html"> <button>Order Now</button>  </a>
+    </div>
+  </div>
+  <div class="card">
+    <img src="images/Banana Smoothie (juice style).jpg" style="width: 350px;height: 300px;"   alt="Chocolate Cake">
+    <div class="card-content">
+      <h3 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Banana Smoothie </h3>
+      <p style="font-family: Georgia, 'Times New Roman', Times, serif;">
+       Banana juice is a creamy and delicious drink made from ripe bananas.
+       It is rich in nutrients and provides a quick boost of energy.
+      </p>
+      <span class="price">$81.99</span>
+      <a href="Ordernow.html"> <button>Order Now</button>  </a>
+    </div>
+  </div>
+</div>
+
+ </div>
+
+<br>
+<br>
+<br>
+
+
+<div id="gfg"></div>
+<footer>
+    <div class="footer-content">  
+        <h1 style="font-size: 20px;">ENVANTO MARKET</h1>
+        <li>Terms</li> 
+        <li>Licenses</li>
+        <li >Become an affilicte</li>
+        <li>Cookies</li>
+        <li>Cookie Setting</li>
+    </div>
+    <div class="footer-content">       
+            <h1 style="font-size: 20px;">HELP</h1>
+            <li>Help Center</li> 
+            <li>Authors</li>
+    </div>
+    <div class="footer-content">
+        <h1 style="font-size: 20px;">OUR COMMUNITY</h1>
+        <li>Community</li> 
+        <li>Blog</li>
+        <li>Forums</li>
+        <li>Meetups</li>
+    </div>
+    <div class="footer-content">
+        <h1 style="font-size: 20px;">MEET ENVATO</h1>
+        <li>About Envato</li> 
+        <li>Careers</li>
+        <li>Privacy Policy</li>
+        <li>Do not sell or share my personal information</li>
+        <li>Sitemap</li>
+    </div>
+    <div>
+    <h1><img src="images/icons8-hiragana-e-50.png" style="margin-left: 1000px;" height="30px" width="30px">envato market</h1>
+    <h2 style="font-size: 20px; margin-left: 950px;">items sold</h2>
+    <h3 style="font-size: 20px; margin-left: 950px;">75,984,654</h3>
+    <h4 style="font-size: 20px; margin-left: 950px;">community earings</h4>
+    <h5 style="font-size: 20px; margin-left: 950px;">$1,180,190,638</h5>
+    </div>
+    <div>
+        <div><a href="https://www.youtube.com"><img src="images/youtube img.png" height="40px" width="40px"></a> <a href="https://twitter.com"><img src="images/twitter image.png" height="40px" width="40px"></a><a href="https://www.instagram.com"><img src="images/instagram.png" height="40px" width="40px"></a><a href="https://www.facebook.com"><img src="images/facebook img.png" height="40px" width="40px"></a></div>
+        <hr>
+        <div class="footer-content">   
+        <h1 style="font-size: 20px;">Envato.com</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Envato Element</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Placeit by Envato</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Envato Tuts+</h1>                                       
+        <h1 style="font-size: 20px;margin-left: 12px;">All Products</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Sitemap</h1></div>
+        <div>
+        <h1 style="font-size: 30px; margin-left: 1110px;">Certified</h1>
+        <div><img src="images/circled b.png" style="font-size: 80px;margin-left: 1100px;height: 100px; width: 100px;padding-bottom: 20px;"></div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </body>
+    </html>

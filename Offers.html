@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Cravings Bakery - Offers</title>
+
+<style>
+
+
+
+
+*{
+        margin: 0px;
+        padding: 0px;
+    }
+    .ul{
+        list-style-type: none;
+        margin-left: 15%;
+      
+    }
+    li a
+    {
+        text-decoration: none;
+        font-size: large;
+        color: black;
+    }
+    .list{
+        display: inline-block;
+        font-size: 40px;
+        padding-right: 30px;
+        margin-top: 20px;
+    }
+   h1
+    {
+        font-size: 35px;
+        font-family: 'lucida sans';
+        margin-bottom: 15px;
+    }
+    nav{
+        background-color: peru;
+        position: sticky;
+        top: 0;
+        display: flex;
+    }
+ h1,.ul
+    {
+        display: inline-block;
+    }
+
+    .list-item{
+        display: inline-block;
+    }
+    .product{
+        text-decoration: none;
+        font-size: 30px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding-right: 60px;
+        color: black;
+    }
+    
+    .search-bar{
+        height:30px; 
+        width:350px; 
+        margin-top: 25px; 
+        margin-left: 170px;
+    }
+
+.offer{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+}
+
+/* Header Banner */
+.header {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+.header p {
+    font-size: 18px;
+}
+
+/* Offer Section */
+.offers {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.offer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Offer Card */
+.offer-card {
+    background: white;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-10px);
+}
+
+.offer-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.offer-content {
+    padding: 20px;
+}
+
+.offer-content h3 {
+    margin: 10px 0;
+    color: #333;
+}
+
+.price {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+    margin-right: 10px;
+}
+
+.new-price {
+    color: #e63946;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+button {
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #e63946;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .offer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+
+
+
+    footer{
+        background-color: peru;
+        text-align: center;
+        height: 550px;
+        width: 100%;
+        /*margin-right: 500px;*/
+       /* font-size: 20px;*/}
+.footer-content{
+        display: inline-block;
+        list-style-type: none;
+        text-align: justify;
+        margin-right: 100px
+        
+        ;
+        margin-bottom: 20px;
+    }
+
+</style>
+
+</head>
+<body>
+
+
+<nav>
+    <h1><img src="images/icons8-bakery-shop-96.png" style="height: 60px;width: 60px;">Bakery Shop</h1>
+    <div class="search-box">
+    <input type="text" value="Search Your Favorite Items" class="search-bar">
+    <span class="search-icon"><i class="html/search bar.png"></i></span>
+    </div>
+    <ul class="ul">
+        <li class="list"><img src="images/home (1).png" alt="" width="25px" height="25px"><a href="">Home</a></li>
+        <li class="list"><img src="images/menu.png" alt="" width="25px" height="25px"><a href="">Menu</a></li>
+        <li class="list"><img src="images/icons8-offers-64.png" alt="" width="25px" height="25px"><a href="">Offers</a></li>
+        <!-- <li class="list"><img src="" alt="" width="25px" height="25px"><a href="">Online Ordering</a></li> -->
+        <li class="list"><img src="images/icons8-giftbox-66.png" alt="" width="25px" height="25px"><a href="">Gift Box</a></li>
+    </ul>
+    </nav> 
+
+
+
+
+
+
+
+
+
+
+    
+    
+<div class="offer">
+<div class="header">
+    <h1>Sweet Cravings Bakery</h1>
+    <p>🔥 Today’s Special Offers 🔥</p>
+</div>
+
+<div class="offers">
+    <div class="offer-container">
+
+        <div class="offer-card">
+            <img src="images/chocolatecake menu item.jpg" alt="Cake">
+            <div class="offer-content">
+                <h3>Chocolate Cake Combo</h3>
+                <div class="price">
+                    <span class="old-price">₹799</span>
+                    <span class="new-price">₹699</span>
+                </div>
+                <a href="Ordernow.html"><button>Order Now</button></a>
+            </div>
+        </div>
+
+        <div class="offer-card">
+            <img src="images/evening snacks.jpg" alt="Snack Combo">
+            <div class="offer-content">
+                <h3>Snacks Combo</h3>
+                <div class="price">
+                    <span class="old-price">₹129</span>
+                    <span class="new-price">₹99</span>
+                </div>
+                 <a href="Ordernow.html"> <button>Order Now</button> </a>
+
+            </div>
+        </div>
+
+        <div class="offer-card">
+            <img src="images/ice cream.jpg" alt="Cupcakes">
+            <div class="offer-content">
+                <h3>Family Pack Ice Cream</h3>
+                <div class="price">
+                    <span class="old-price">₹399</span>
+                    <span class="new-price">₹349</span>
+                </div>
+                <a href="Ordernow.html"> <button>Order Now</button> </a>
+            </div>
+        </div>
+
+    </div>
+</div>
+</div>
+
+<br>
+<br>
+<br>
+
+
+
+
+<div id="gfg"></div>
+<footer>
+    <div class="footer-content">  
+        <h1 style="font-size: 20px;">ENVANTO MARKET</h1>
+        <li>Terms</li> 
+        <li>Licenses</li>
+        <li >Become an affilicte</li>
+        <li>Cookies</li>
+        <li>Cookie Setting</li>
+    </div>
+    <div class="footer-content">       
+            <h1 style="font-size: 20px;">HELP</h1>
+            <li>Help Center</li> 
+            <li>Authors</li>
+    </div>
+    <div class="footer-content">
+        <h1 style="font-size: 20px;">OUR COMMUNITY</h1>
+        <li>Community</li> 
+        <li>Blog</li>
+        <li>Forums</li>
+        <li>Meetups</li>
+    </div>
+    <div class="footer-content">
+        <h1 style="font-size: 20px;">MEET ENVATO</h1>
+        <li>About Envato</li> 
+        <li>Careers</li>
+        <li>Privacy Policy</li>
+        <li>Do not sell or share my personal information</li>
+        <li>Sitemap</li>
+    </div>
+    <div>
+    <h1><img src="images/icons8-hiragana-e-50.png" style="margin-left: 1000px;" height="30px" width="30px">envato market</h1>
+    <h2 style="font-size: 20px; margin-left: 950px;">items sold</h2>
+    <h3 style="font-size: 20px; margin-left: 950px;">75,984,654</h3>
+    <h4 style="font-size: 20px; margin-left: 950px;">community earings</h4>
+    <h5 style="font-size: 20px; margin-left: 950px;">$1,180,190,638</h5>
+    </div>
+    <div>
+        <div><a href="https://www.youtube.com"><img src="images/youtube img.png" height="40px" width="40px"></a> <a href="https://twitter.com"><img src="images/twitter image.png" height="40px" width="40px"></a><a href="https://www.instagram.com"><img src="images/instagram.png" height="40px" width="40px"></a><a href="https://www.facebook.com"><img src="images/facebook img.png" height="40px" width="40px"></a></div>
+        <hr>
+        <div class="footer-content">   
+        <h1 style="font-size: 20px;">Envato.com</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Envato Element</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Placeit by Envato</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Envato Tuts+</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">All Products</h1>
+        <h1 style="font-size: 20px;margin-left: 12px;">Sitemap</h1></div>
+        <div>
+        <h1 style="font-size: 30px; margin-left: 1110px;">Certified</h1>
+        <div><img src="images/circled b.png" style="font-size: 80px;margin-left: 1100px;height: 100px; width: 100px;padding-bottom: 20px;"></div>
+        </div>
+
+
+</body>
+</html>
